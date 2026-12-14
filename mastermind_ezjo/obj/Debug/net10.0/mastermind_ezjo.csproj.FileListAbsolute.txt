@@ -1,0 +1,15 @@
+C:\Users\UjhegyiMilan\Documents\github\mastermind_ezjo\mastermind_ezjo\bin\Debug\net10.0\mastermind_ezjo.exe
+C:\Users\UjhegyiMilan\Documents\github\mastermind_ezjo\mastermind_ezjo\bin\Debug\net10.0\mastermind_ezjo.deps.json
+C:\Users\UjhegyiMilan\Documents\github\mastermind_ezjo\mastermind_ezjo\bin\Debug\net10.0\mastermind_ezjo.runtimeconfig.json
+C:\Users\UjhegyiMilan\Documents\github\mastermind_ezjo\mastermind_ezjo\bin\Debug\net10.0\mastermind_ezjo.dll
+C:\Users\UjhegyiMilan\Documents\github\mastermind_ezjo\mastermind_ezjo\bin\Debug\net10.0\mastermind_ezjo.pdb
+C:\Users\UjhegyiMilan\Documents\github\mastermind_ezjo\mastermind_ezjo\obj\Debug\net10.0\mastermind_ezjo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UjhegyiMilan\Documents\github\mastermind_ezjo\mastermind_ezjo\obj\Debug\net10.0\mastermind_ezjo.AssemblyInfoInputs.cache
+C:\Users\UjhegyiMilan\Documents\github\mastermind_ezjo\mastermind_ezjo\obj\Debug\net10.0\mastermind_ezjo.AssemblyInfo.cs
+C:\Users\UjhegyiMilan\Documents\github\mastermind_ezjo\mastermind_ezjo\obj\Debug\net10.0\mastermind_ezjo.csproj.CoreCompileInputs.cache
+C:\Users\UjhegyiMilan\Documents\github\mastermind_ezjo\mastermind_ezjo\obj\Debug\net10.0\mastermind_ezjo.sourcelink.json
+C:\Users\UjhegyiMilan\Documents\github\mastermind_ezjo\mastermind_ezjo\obj\Debug\net10.0\mastermind_ezjo.dll
+C:\Users\UjhegyiMilan\Documents\github\mastermind_ezjo\mastermind_ezjo\obj\Debug\net10.0\refint\mastermind_ezjo.dll
+C:\Users\UjhegyiMilan\Documents\github\mastermind_ezjo\mastermind_ezjo\obj\Debug\net10.0\mastermind_ezjo.pdb
+C:\Users\UjhegyiMilan\Documents\github\mastermind_ezjo\mastermind_ezjo\obj\Debug\net10.0\mastermind_ezjo.genruntimeconfig.cache
+C:\Users\UjhegyiMilan\Documents\github\mastermind_ezjo\mastermind_ezjo\obj\Debug\net10.0\ref\mastermind_ezjo.dll
